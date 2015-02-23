@@ -47,6 +47,7 @@
 
 11. Navigate to http://raxio2015-gerrit.dimitryushakov.com and create a new user
 12. Register your email address, a unique user name, and copy your ssh key you generated for Jenkins user.
+![](https://github.com/Rax-io-CI-CD/raxio_prereqs/blob/master/images/gerrit_image.png)
 13. Register your project with raxio-cd-demo project
 
 ### Clone "OpenStack" project
