@@ -1,0 +1,54 @@
+# Rax.IO 2015 CI/CD Workshop
+
+## Installation
+
+### Mac
+
+1. Install Virtualbox (http://download.virtualbox.org/virtualbox/4.3.22/VirtualBox-4.3.22-98236-OSX.dmg)
+2. Install Vagrant (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.2.dmg)
+3. Install ChefDK for converging Jenkins cookbook and installing sonar (https://opscode-omnibus-packages.s3.amazonaws.com/mac_os_x/10.8/x86_64/chefdk-0.4.0-1.dmg)
+
+### Windows
+
+**Quick note**: you may not have administrator access to install these tools.  If you aren't able to, you will have to spin up a cloud virtual machine (can be a Windows vm) and install everything there:
+
+1. Install Virtualbox (http://download.virtualbox.org/virtualbox/4.3.22/VirtualBox-4.3.22-98236-Win.exe)
+2. Install Vagrant (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.2.msi)
+3. Install ChefDK for converging Jenkins cookbook and installing sonar (https://opscode-omnibus-packages.s3.amazonaws.com/windows/2008r2/x86_64/chefdk-0.4.0-1.msi)
+
+### Linux
+
+1. Install Virtualbox (https://www.virtualbox.org/wiki/Linux_Downloads)
+2. Install Vagrant (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.2_x86_64.deb or https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.2_x86_64.rpm)
+3. Install ChefDK for converging Jenkins cookbook and installing sonar (https://opscode-omnibus-packages.s3.amazonaws.com/ubuntu/12.04/x86_64/chefdk_0.4.0-1_amd64.deb or https://opscode-omnibus-packages.s3.amazonaws.com/el/6/x86_64/chefdk-0.4.0-1.x86_64.rpm)
+
+## Spin up Vagrant
+
+4. Set up Rackspace cloud account (if you're coming to RAX.IO, the nodes we will create will not go over your allotted budget) (https://cart.rackspace.com/cloud/)
+5. Clone this repository.
+6. Create raxpub file in src directory with your credentials in the following format:
+
+    ````
+    [rackspace_cloud]
+    username = my_username
+    api_key = 01234567890abcdef 
+    ````
+
+7. Run `vagrant up`
+
+### Set up Jenkins private key
+
+8. Log into vagrant `vagrant ssh`
+9. Log in as jenkins user `sudo su jenkins`
+10. Create jenkins private key `ssh-keygen -t rsa` (you don't need a password and save everything as default)
+11. Copy your public key (it's in `/var/lib/jenkins/.ssh/id_rsa.pub`) for the next step.
+
+### Set up Gerrit with your public key
+
+11. Navigate to http://raxio2015-gerrit.dimitryushakov.com and create a new user
+12. Register your email address, a unique user name, and copy your ssh key you generated for Jenkins user.
+13. Register your project with raxio-cd-demo project
+
+### Clone "OpenStack" project
+
+14. Fork OpenStack project (https://github.com/Rax-io-CI-CD/OpenStackProject) and clone your fork locally.
