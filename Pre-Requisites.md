@@ -1,5 +1,14 @@
 # Rax.IO 2015 CI/CD Workshop
 
+### Pre-pre requisites:
+
+For this workshop you will need:
+
+- Github account
+- Rackspace account
+- Machine with administrative access (or a VM)
+- Bastion set up
+
 ## Installation
 
 ### Mac
