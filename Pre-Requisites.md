@@ -45,6 +45,11 @@ For this workshop you will need:
 
 7. Run `vagrant up`
 
+### Set up public proxy for Jenkins and github
+
+1. Download and install ngrok. https://ngrok.com/download
+2. Run it and point to localhost:8000 (The port mapping on host machine)
+
 ### Set up Jenkins private key
 
 8. Log into vagrant `vagrant ssh`
