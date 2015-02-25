@@ -48,7 +48,7 @@ For this workshop you will need:
 ### Set up public proxy for Jenkins and github
 
 1. Download and install ngrok. https://ngrok.com/download
-2. Run it and point to localhost:8000 (The port mapping on host machine)
+2. Run it and point to localhost:8000 (The port mapping on host machine): ./ngrok localhost:8000
 
 ### Set up Jenkins private key
 
