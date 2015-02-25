@@ -20,6 +20,11 @@ Host github.com
   UserKnownHostsFile=/dev/null
 ````
 
+### Overall
+
+raxpub
+source .profile as jenkins user 'cause jenkins can't find ansible
+
 ### Downstream:
 
 Might have to update github, github-api, git, token-macro
