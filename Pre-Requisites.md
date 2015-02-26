@@ -71,6 +71,13 @@ For this workshop you will need:
        StrictHostKeyChecking no
        UserKnownHostsFile=/dev/null
 
+    Host raxio2015-gerrit.dimitryushakov.com
+      HostName raxio2015-gerrit.dimitryushakov.com
+      User git
+      IdentityFile /var/lib/jenkins/.ssh/id_rsa
+      StrictHostKeyChecking no
+      UserKnownHostsFile=/dev/null
+
     ````
 4. Create jenkins private key `ssh-keygen -t rsa` (you don't need a password and save everything as default)
 5. Copy your public key (it's in `/var/lib/jenkins/.ssh/id_rsa.pub`) for the next step.
