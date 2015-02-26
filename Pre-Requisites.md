@@ -47,7 +47,7 @@ Fork the following repositories:
 
     ````
      cd raxio_prereqs/src/autocreator/jobs/raxio_jobs_data
-     sed -i 's/dimtruck/<your GitHub username>/g' *.yml
+     sed -i '' -e 's/dimtruck/<your GitHub username>/g' *.yml
     ````
 
 7. Create raxpub file in the raxio_prereqs/src directory with your credentials in the following format:
