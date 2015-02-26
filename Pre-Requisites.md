@@ -69,8 +69,8 @@ Fork the following repositories:
 
 1. Log into vagrant `vagrant ssh`
 2. Log in as jenkins user `sudo su jenkins`
-3. Create the file /var/lib/jenkins/.ssh/config and add:
-
+3. Create jenkins private key `ssh-keygen -t rsa` (you don't need a password and save everything as default)
+4. Create the file /var/lib/jenkins/.ssh/config and add:
     ````
      Host github.com
        HostName github.com
@@ -107,7 +107,6 @@ Fork the following repositories:
       TCPKeepAlive yes
       ServerAliveInterval 300
     ````
-4. Create jenkins private key `ssh-keygen -t rsa` (you don't need a password and save everything as default)
 5. Copy your public key (it's in `/var/lib/jenkins/.ssh/id_rsa.pub`) for the next step.
 
 
