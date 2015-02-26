@@ -38,11 +38,11 @@ For this workshop you will need:
 6. Set up the Jenkins jobs data with your GitHub username using the following commands:
 
     ````
-     cd rax-io-workshop/raxio_prereqs/src/autocreator/jobs/raxio_jobs_data
+     cd raxio_prereqs/src/autocreator/jobs/raxio_jobs_data
      sed -i 's/dimtruck/<your GitHub username>/g' *.yml
     ````
 
-7. Create raxpub file in src directory with your credentials in the following format:
+7. Create raxpub file in the raxio_prereqs/src directory with your credentials in the following format:
 
     ````
     [rackspace_cloud]
