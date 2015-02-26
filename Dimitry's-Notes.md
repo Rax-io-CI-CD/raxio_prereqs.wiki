@@ -25,9 +25,18 @@ Host github.com
 raxpub
 source .profile as jenkins user 'cause jenkins can't find ansible
 
+sonar has to point to port 9000 because internally that's where it lives...externally it's on 8001 
+
 ### Downstream:
 
-Might have to update github, github-api, git, token-macro
+Have to update 
+GitHub Plugin
+Token Macro Plugin	 
+Git Plugin	 
+GitHub API Plugin	 
+
+-- have to add your token
+
 
 -- just for testing install ngrok.
 -- make sure that you don't have .git at the end of the pr stuff 
