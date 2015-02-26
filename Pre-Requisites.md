@@ -35,9 +35,9 @@ For this workshop you will need:
 
 Fork the following repositories:
 
-* 
-
-
+* https://github.com/Rax-io-CI-CD/raxio-cd-demo
+* https://github.com/Rax-io-CI-CD/raxio_deployment
+* https://github.com/Rax-io-CI-CD/Rax-io-build
 
 ## Spin up Vagrant
 
