@@ -42,7 +42,7 @@ Have to update manually in Jenkins:
 
 have to add your access token to Github Pull Request Builder section in jenkins system configuration
 
-just for testing install ngrok, start it, and copy it to Published Jenkins URL field in jenkins system configuration under Github Pull Request Builder.
+just for testing install ngrok, start it, and copy it to Published Jenkins URL field in jenkins system configuration under Github Pull Request Builder.  Also, copy it into Jenkins URL under Jenkins location or else your reverse proxy will be broken.
 
 make sure that you don't have .git at the end of the pr stuff  (???)
 
