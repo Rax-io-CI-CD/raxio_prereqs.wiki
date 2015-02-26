@@ -50,3 +50,8 @@ make sure that you don't have .git at the end of the pr stuff  (???)
 
 Add jenkins and own user ssh key to gerrit
 restart the jenkins server!
+
+### Deployments:
+
+add export GITHUB_TOKEN=<your github token> to .profile
+comment out test so that the deployment passes
