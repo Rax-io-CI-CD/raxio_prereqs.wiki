@@ -1,15 +1,19 @@
-Step 1. Go to raxio_jobs_data_public_upstream_merge job and update PrivateRepo with https://github.com/dimtruck/OpenStackProject.git
+Step 1. Go to raxio_jobs_data_public_upstream_merge job and update PrivateRepo with your private repository!
 
 Step 2. Add your public key you generated to your user and also set up git config
+
+Example:
+
+````
    78  git config --local user.name "dimtruck"
    79  git config --local user.email "dimalg@gmail.com"
+````
 
-Add rax.py to path
-Add .profile 
+Add .profile to jenkins user (can just copy from /home/vagrant/.profile)
 
-Add your key to your private clone in Github
+Add your ssh key to your private clone in Github
 
-Add key to ssh/config
+Update .ssh/config for jenkins user
 
 ````
 Host github.com
@@ -22,24 +26,25 @@ Host github.com
 
 ### Overall
 
-raxpub
-source .profile as jenkins user 'cause jenkins can't find ansible
+Create .raxpub as jenkins user in /var/lib/jenkins.  That should have all public cloud information
+source .profile as jenkins user for jenkins can't find ansible
 
 sonar has to point to port 9000 because internally that's where it lives...externally it's on 8001 
 
 ### Downstream:
 
-Have to update 
-GitHub Plugin
-Token Macro Plugin	 
-Git Plugin	 
-GitHub API Plugin	 
+Have to update manually in Jenkins:
 
--- have to add your token
+- GitHub Plugin
+- Token Macro Plugin	 
+- Git Plugin	 
+- GitHub API Plugin	 
 
+have to add your access token to Github Pull Request Builder section in jenkins system configuration
 
--- just for testing install ngrok.
--- make sure that you don't have .git at the end of the pr stuff 
+just for testing install ngrok, start it, and copy it to Published Jenkins URL field in jenkins system configuration under Github Pull Request Builder.
+
+make sure that you don't have .git at the end of the pr stuff  (???)
 
 ### Upstream:
 
