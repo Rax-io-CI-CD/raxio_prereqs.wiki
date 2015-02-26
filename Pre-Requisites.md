@@ -35,7 +35,14 @@ For this workshop you will need:
 
 4. Set up Rackspace cloud account (if you're coming to RAX.IO, the nodes we will create will not go over your allotted budget) (https://cart.rackspace.com/cloud/)
 5. Clone this repository.
-6. Create raxpub file in src directory with your credentials in the following format:
+6. Set up the Jenkins jobs data with your GitHub username using the following commands:
+
+    ````
+     cd rax-io-workshop/raxio_prereqs/src/autocreator/jobs/raxio_jobs_data
+     sed -i 's/dimtruck/<your GitHub username>/g' *.yml
+    ````
+
+7. Create raxpub file in src directory with your credentials in the following format:
 
     ````
     [rackspace_cloud]
@@ -43,7 +50,7 @@ For this workshop you will need:
     api_key = 01234567890abcdef 
     ````
 
-7. Run `vagrant up`
+8. Run `vagrant up`
 
 ### Set up public proxy for Jenkins and github
 
