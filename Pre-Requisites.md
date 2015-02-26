@@ -31,6 +31,14 @@ For this workshop you will need:
 2. Install Vagrant (https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.2_x86_64.deb or https://dl.bintray.com/mitchellh/vagrant/vagrant_1.7.2_x86_64.rpm)
 3. Install ChefDK for converging Jenkins cookbook and installing sonar (https://opscode-omnibus-packages.s3.amazonaws.com/ubuntu/12.04/x86_64/chefdk_0.4.0-1_amd64.deb or https://opscode-omnibus-packages.s3.amazonaws.com/el/6/x86_64/chefdk-0.4.0-1.x86_64.rpm)
 
+## Repositories
+
+Fork the following repositories:
+
+* 
+
+
+
 ## Spin up Vagrant
 
 4. Set up Rackspace cloud account (if you're coming to RAX.IO, the nodes we will create will not go over your allotted budget) (https://cart.rackspace.com/cloud/)
@@ -78,6 +86,24 @@ For this workshop you will need:
       StrictHostKeyChecking no
       UserKnownHostsFile=/dev/null
 
+    Host bastion
+      Hostname cbast.dfw1.rackspace.com
+      ProxyCommand none
+      User <SSO>
+      IdentityFile /var/lib/jenkins/.ssh/<SSO RSA>
+      ControlMaster auto
+      ForwardAgent yes
+      ControlPath ~/.ssh/master-%r@%h:%p
+
+    Host !bastion !github.com !raxio2015-gerrit.dimitryushakov.com *
+      CheckHostIP no
+      ProxyCommand ssh -q -W %h:%p <SSO>@bastion
+      ForwardAgent no
+      GSSAPIAuthentication no
+      VerifyHostKeyDNS no
+      HashKnownHosts no
+      TCPKeepAlive yes
+      ServerAliveInterval 300
     ````
 4. Create jenkins private key `ssh-keygen -t rsa` (you don't need a password and save everything as default)
 5. Copy your public key (it's in `/var/lib/jenkins/.ssh/id_rsa.pub`) for the next step.
