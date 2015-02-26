@@ -59,19 +59,29 @@ For this workshop you will need:
 
 ### Set up Jenkins private key
 
-8. Log into vagrant `vagrant ssh`
-9. Log in as jenkins user `sudo su jenkins`
-10. Create jenkins private key `ssh-keygen -t rsa` (you don't need a password and save everything as default)
-11. Copy your public key (it's in `/var/lib/jenkins/.ssh/id_rsa.pub`) for the next step.
+1. Log into vagrant `vagrant ssh`
+2. Log in as jenkins user `sudo su jenkins`
+3. Create the file /var/lib/jenkins/.ssh/config and add:
+    ```
+     Host github.com
+       HostName github.com
+       User git
+       IdentityFile /var/lib/jenkins/.ssh/id_rsa
+       StrictHostKeyChecking no
+       UserKnownHostsFile=/dev/null
+    ```
+4. Create jenkins private key `ssh-keygen -t rsa` (you don't need a password and save everything as default)
+5. Copy your public key (it's in `/var/lib/jenkins/.ssh/id_rsa.pub`) for the next step.
+
 
 ### Set up Gerrit with your public key
 
-11. Navigate to http://raxio2015-gerrit.dimitryushakov.com and create a new user
-12. Register your email address, a unique user name, and copy your ssh key you generated for Jenkins user.
+1. Navigate to http://raxio2015-gerrit.dimitryushakov.com and create a new user
+2. Register your email address, a unique user name, and copy your ssh key you generated for Jenkins user.
 ![](https://github.com/Rax-io-CI-CD/raxio_prereqs/blob/master/images/gerrit_image.png)
-13. Register your project with raxio-cd-demo project
+3. Register your project with raxio-cd-demo project
 
 ### Clone "OpenStack" project
 
-14. Fork OpenStack project (https://github.com/Rax-io-CI-CD/OpenStackProject) and clone your fork locally.
-15. Add your public key to your forked repository. This is under Settings -> Deploy Keys on the right side of your repository.
+1. Fork OpenStack project (https://github.com/Rax-io-CI-CD/OpenStackProject) and clone your fork locally.
+2. Add your public key to your forked repository. This is under Settings -> Deploy Keys on the right side of your repository.
