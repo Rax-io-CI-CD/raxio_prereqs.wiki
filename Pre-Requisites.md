@@ -86,6 +86,7 @@ Fork the following repositories:
       StrictHostKeyChecking no
       UserKnownHostsFile=/dev/null
 
+    # you need bastion if on vpn
     Host bastion
       Hostname cbast.dfw1.rackspace.com
       ProxyCommand none
@@ -95,6 +96,7 @@ Fork the following repositories:
       ForwardAgent yes
       ControlPath ~/.ssh/master-%r@%h:%p
 
+    # you need bastion if on vpn
     Host !bastion !github.com !raxio2015-gerrit.dimitryushakov.com *
       CheckHostIP no
       ProxyCommand ssh -q -W %h:%p <SSO>@bastion
@@ -120,3 +122,7 @@ Fork the following repositories:
 
 1. Fork OpenStack project (https://github.com/Rax-io-CI-CD/OpenStackProject) and clone your fork locally.
 2. Add your public key to your forked repository. This is under Settings -> Deploy Keys on the right side of your repository.
+
+### Update deployments repository
+
+Update public key in deploy.yml to point to your sso public key instead of jenkins public key if you're behind a VPN.  You will also want to add your sso public key to Github
