@@ -119,7 +119,7 @@ Fork the following repositories:
 
 ### Clone "OpenStack" project
 
-1. Fork OpenStack project (https://github.com/Rax-io-CI-CD/OpenStackProject) and clone your fork locally.
+1. Fork OpenStack project (https://github.com/Rax-io-CI-CD/raxio-cd-demo) and clone your fork locally.
 2. Add your public key to your forked repository. This is under Settings -> Deploy Keys on the right side of your repository.
 
 ### Update deployments repository
