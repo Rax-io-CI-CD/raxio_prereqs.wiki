@@ -117,6 +117,10 @@ Fork the following repositories:
 ![](https://github.com/Rax-io-CI-CD/raxio_prereqs/blob/master/images/gerrit_image.png)
 3. Register your project with raxio-cd-demo project
 
+### Install git-review
+
+1. Navigate to http://docs.openstack.org/infra/manual/developers.html#installing-git-review
+
 ### Update "OpenStack" deploy key
 
 1. Add your public key to your forked repository. This is under Settings -> Deploy Keys on the right side of your repository.
